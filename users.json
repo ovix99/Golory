@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "password": "fdb420b73cbe242bfcf946b4a5e095d711c891ed78e12a724b9878166a4068c8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796135819.6995027
+  },
+  "ovix99": {
+    "password": "eaa43fda6e501287ab86ceba8e1e60d1cd70c78499d757576e7058be341abf4e",
+    "is_admin": false,
+    "credits": 9999995,
+    "guilds": [
+      {
+        "guild_id": "3107851034",
+        "clan_id": "3107851034",
+        "launch_id": "3107851034_1796136335871_3009",
+        "count": 4,
+        "region": "BD",
+        "at": 1796136335.87382
+      }
+    ],
+    "created": 1796135819.7851813
+  }
+}
